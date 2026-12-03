@@ -9,6 +9,7 @@ return {
 				force_ft = "python",
 			})
 		end,
+		enabled = false,
 	},
 	{
 		"FranckKernel/jupynvim",

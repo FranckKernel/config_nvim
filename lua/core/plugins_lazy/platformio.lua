@@ -1,4 +1,5 @@
 local gu = require("_before.general_utils")
+-- Some plugin for PlatformIO Ecosystem, used for embedded toolchains.
 
 local function has_platformio_project()
 	local project_root = gu.find_project_root()
